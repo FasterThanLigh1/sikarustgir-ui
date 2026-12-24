@@ -1,6 +1,6 @@
 [package]
 name = "sikarustgir"
-version = "1.0.0"
+version = "1.0.2"
 description = "A simple window for the Sikarugir bottles on your Mac"
 edition = "2024"
 license = "MIT"
