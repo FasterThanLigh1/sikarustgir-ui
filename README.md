@@ -19,6 +19,12 @@ It never changes files inside a bottle. To create or configure a bottle, use Sik
 
 Apple plans to remove most of Rosetta in macOS 28. Bottles with an Intel engine, like the one tested here, may stop working then.
 
+## Install
+
+1. Download the `.dmg` from the [latest release](https://github.com/FasterThanLigh1/sikarustgir-ui/releases/latest), open it, and drag Sikarustgir to Applications.
+2. Open Sikarustgir. macOS blocks it the first time, because it is not notarized by Apple.
+3. Go to System Settings → Privacy & Security, and choose Open Anyway. You only do this once per version.
+
 ## Good to know
 
 - Stop closes every app in the bottle. Sikarugir cannot stop just one.
@@ -46,6 +52,16 @@ One more test runs Notepad in a real bottle. It closes every app in that bottle,
 ```sh
 SIKARUGIR_TEST_BOTTLE=/path/to/Test.app cargo test -- --ignored
 ```
+
+### Release
+
+On an up-to-date `main` with no uncommitted changes, signed in to `gh` with write access:
+
+```sh
+script/release v1.2.3
+```
+
+This runs the checks, sets the version, builds a `.dmg` for Apple Silicon and Intel, pushes a tag, and publishes a GitHub release. Nothing is published if a check or the build fails.
 
 ## License
 
