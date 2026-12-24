@@ -35,5 +35,5 @@
 ## 6. Finish
 
 - [x] 6.1 Run the Rust tests, frontend tests and type check
-- [ ] 6.2 With the PO's permission, try the app on a real bottle: run two apps, quit and reopen this app, then stop the bottle
+- [x] 6.2 With the PO's permission, try the app on a real bottle: run two apps, quit and reopen this app, then stop the bottle
 - [x] 6.3 Write a README with requirements, the tested Sikarugir version, the Rosetta limit, log privacy, and a note that the project is not affiliated with Sikarugir
