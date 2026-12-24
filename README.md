@@ -2,6 +2,8 @@
 
 A simple macOS window for the [Sikarugir](https://github.com/Sikarugir-App/Sikarugir) bottles you already have. Pick a bottle, double-click an app, and it runs.
 
+**[Download the latest version](https://github.com/FasterThanLigh1/sikarustgir-ui/releases/latest)** · [All releases](https://github.com/FasterThanLigh1/sikarustgir-ui/releases)
+
 This is an independent project. It is not affiliated with or supported by the Sikarugir team, and it does not include any Sikarugir files.
 
 ## What it does
@@ -21,9 +23,28 @@ Apple plans to remove most of Rosetta in macOS 28. Bottles with an Intel engine,
 
 ## Install
 
-1. Download the `.dmg` from the [latest release](https://github.com/FasterThanLigh1/sikarustgir-ui/releases/latest), open it, and drag Sikarustgir to Applications.
-2. Open Sikarustgir. macOS blocks it the first time, because it is not notarized by Apple.
-3. Go to System Settings → Privacy & Security, and choose Open Anyway. You only do this once per version.
+### 1. Set up Sikarugir
+
+Skip this step if you already have a bottle.
+
+Install Sikarugir by following the instructions on its [official GitHub page](https://github.com/Sikarugir-App/Sikarugir), then use it to create a bottle and install your Windows app.
+
+> [!CAUTION]
+> Get Sikarugir only from its official GitHub. The Sikarugir team warns that sikarugir.com is not theirs, and that anyone who used it should scan their Mac for malware.
+
+### 2. Install Sikarustgir
+
+1. Open the [latest release](https://github.com/FasterThanLigh1/sikarustgir-ui/releases/latest) and, under Assets, download the file ending in `.dmg`. It is built for Apple Silicon and Intel Macs, but has not been tested on Intel yet.
+2. Open the `.dmg` and drag Sikarustgir to Applications.
+3. Open Sikarustgir. macOS blocks it the first time, because it is not notarized by Apple.
+4. Go to System Settings → Privacy & Security, and choose Open Anyway. You only do this once per version.
+
+To update, quit Sikarustgir and repeat these steps with the new version, replacing the old app. Your added apps are kept.
+
+## Sikarugir links
+
+- [Sikarugir](https://github.com/Sikarugir-App/Sikarugir): the official project, with its install instructions.
+- [Report a Sikarugir problem](https://github.com/Sikarugir-App/Sikarugir/issues): for problems with bottles or Wine. For problems with this window, [open an issue here](https://github.com/FasterThanLigh1/sikarustgir-ui/issues).
 
 ## Good to know
 
