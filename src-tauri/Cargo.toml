@@ -1,0 +1,30 @@
+[package]
+name = "sikarustgir"
+version = "1.0.0"
+description = "A simple window for the Sikarugir bottles on your Mac"
+edition = "2024"
+license = "MIT"
+
+[lib]
+name = "sikarustgir_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+plist = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true

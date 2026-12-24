@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "basecoat-css";
+
+html,
+body,
+#app {
+  height: 100%;
+}
+
+body {
+  @apply cursor-default text-sm select-none;
+}
